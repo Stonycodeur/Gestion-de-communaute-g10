@@ -1,0 +1,5 @@
+# Route toutes les URL /api/* vers le contrôleur PHP. Requiert mod_rewrite et AllowOverride All.
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]

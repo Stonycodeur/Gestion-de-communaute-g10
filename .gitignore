@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+api/storage/private/*
+!api/storage/private/.gitkeep
+api/public/uploads/*
+!api/public/uploads/.gitkeep
+.DS_Store
+g10_community_avec_vos_donnees.sql

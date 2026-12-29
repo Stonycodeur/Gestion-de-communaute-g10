@@ -1,0 +1,15 @@
+{
+  "name": "g10-community",
+  "private": true,
+  "scripts": {
+    "dev": "php api/database/migrate.php && concurrently -k -n API,WEB -c blue,green \"npm run api\" \"npm --prefix web run dev\"",
+    "api": "php -S 127.0.0.1:8000 -t api/public api/public/index.php",
+    "migrate": "php api/database/migrate.php",
+    "build": "npm --prefix web run build",
+    "test": "npm --prefix web run test:smoke",
+    "postinstall": "npm --prefix web install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}

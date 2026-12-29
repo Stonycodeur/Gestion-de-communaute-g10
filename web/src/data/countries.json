@@ -1,0 +1,1741 @@
+[
+  {
+    "code": "AF",
+    "name": "Afghanistan",
+    "callingCodes": [
+      "+93"
+    ]
+  },
+  {
+    "code": "ZA",
+    "name": "Afrique du Sud",
+    "callingCodes": [
+      "+27"
+    ]
+  },
+  {
+    "code": "AL",
+    "name": "Albanie",
+    "callingCodes": [
+      "+355"
+    ]
+  },
+  {
+    "code": "DZ",
+    "name": "Algérie",
+    "callingCodes": [
+      "+213"
+    ]
+  },
+  {
+    "code": "DE",
+    "name": "Allemagne",
+    "callingCodes": [
+      "+49"
+    ]
+  },
+  {
+    "code": "AD",
+    "name": "Andorre",
+    "callingCodes": [
+      "+376"
+    ]
+  },
+  {
+    "code": "AO",
+    "name": "Angola",
+    "callingCodes": [
+      "+244"
+    ]
+  },
+  {
+    "code": "AI",
+    "name": "Anguilla",
+    "callingCodes": [
+      "+1264"
+    ]
+  },
+  {
+    "code": "AQ",
+    "name": "Antarctique",
+    "callingCodes": []
+  },
+  {
+    "code": "AG",
+    "name": "Antigua-et-Barbuda",
+    "callingCodes": [
+      "+1268"
+    ]
+  },
+  {
+    "code": "SA",
+    "name": "Arabie saoudite",
+    "callingCodes": [
+      "+966"
+    ]
+  },
+  {
+    "code": "AR",
+    "name": "Argentine",
+    "callingCodes": [
+      "+54"
+    ]
+  },
+  {
+    "code": "AM",
+    "name": "Arménie",
+    "callingCodes": [
+      "+374"
+    ]
+  },
+  {
+    "code": "AW",
+    "name": "Aruba",
+    "callingCodes": [
+      "+297"
+    ]
+  },
+  {
+    "code": "AU",
+    "name": "Australie",
+    "callingCodes": [
+      "+61"
+    ]
+  },
+  {
+    "code": "AT",
+    "name": "Autriche",
+    "callingCodes": [
+      "+43"
+    ]
+  },
+  {
+    "code": "AZ",
+    "name": "Azerbaïdjan",
+    "callingCodes": [
+      "+994"
+    ]
+  },
+  {
+    "code": "BS",
+    "name": "Bahamas",
+    "callingCodes": [
+      "+1 242"
+    ]
+  },
+  {
+    "code": "BH",
+    "name": "Bahreïn",
+    "callingCodes": [
+      "+973"
+    ]
+  },
+  {
+    "code": "BD",
+    "name": "Bangladesh",
+    "callingCodes": [
+      "+880"
+    ]
+  },
+  {
+    "code": "BB",
+    "name": "Barbade",
+    "callingCodes": [
+      "+1246"
+    ]
+  },
+  {
+    "code": "BE",
+    "name": "Belgique",
+    "callingCodes": [
+      "+32"
+    ]
+  },
+  {
+    "code": "BZ",
+    "name": "Belize",
+    "callingCodes": [
+      "+501"
+    ]
+  },
+  {
+    "code": "BM",
+    "name": "Bermudes",
+    "callingCodes": [
+      "+1441"
+    ]
+  },
+  {
+    "code": "BT",
+    "name": "Bhoutan",
+    "callingCodes": [
+      "+975"
+    ]
+  },
+  {
+    "code": "BY",
+    "name": "Biélorussie",
+    "callingCodes": [
+      "+375"
+    ]
+  },
+  {
+    "code": "BO",
+    "name": "Bolivie",
+    "callingCodes": [
+      "+591"
+    ]
+  },
+  {
+    "code": "BA",
+    "name": "Bosnie-Herzégovine",
+    "callingCodes": [
+      "+387"
+    ]
+  },
+  {
+    "code": "BW",
+    "name": "Botswana",
+    "callingCodes": [
+      "+267"
+    ]
+  },
+  {
+    "code": "BN",
+    "name": "Brunei",
+    "callingCodes": [
+      "+673"
+    ]
+  },
+  {
+    "code": "BR",
+    "name": "Brésil",
+    "callingCodes": [
+      "+55"
+    ]
+  },
+  {
+    "code": "BG",
+    "name": "Bulgarie",
+    "callingCodes": [
+      "+359"
+    ]
+  },
+  {
+    "code": "BF",
+    "name": "Burkina Faso",
+    "callingCodes": [
+      "+226"
+    ]
+  },
+  {
+    "code": "BI",
+    "name": "Burundi",
+    "callingCodes": [
+      "+257"
+    ]
+  },
+  {
+    "code": "BJ",
+    "name": "Bénin",
+    "callingCodes": [
+      "+229"
+    ]
+  },
+  {
+    "code": "KH",
+    "name": "Cambodge",
+    "callingCodes": [
+      "+855"
+    ]
+  },
+  {
+    "code": "CM",
+    "name": "Cameroun",
+    "callingCodes": [
+      "+237"
+    ]
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "callingCodes": [
+      "+1"
+    ]
+  },
+  {
+    "code": "CV",
+    "name": "Cap-Vert",
+    "callingCodes": [
+      "+238"
+    ]
+  },
+  {
+    "code": "CL",
+    "name": "Chili",
+    "callingCodes": [
+      "+56"
+    ]
+  },
+  {
+    "code": "CN",
+    "name": "Chine",
+    "callingCodes": [
+      "+86"
+    ]
+  },
+  {
+    "code": "CY",
+    "name": "Chypre",
+    "callingCodes": [
+      "+357"
+    ]
+  },
+  {
+    "code": "CO",
+    "name": "Colombie",
+    "callingCodes": [
+      "+57"
+    ]
+  },
+  {
+    "code": "KM",
+    "name": "Comores",
+    "callingCodes": [
+      "+269"
+    ]
+  },
+  {
+    "code": "CG",
+    "name": "Congo-Brazzaville",
+    "callingCodes": [
+      "+242"
+    ]
+  },
+  {
+    "code": "CD",
+    "name": "Congo-Kinshasa",
+    "callingCodes": [
+      "+243"
+    ]
+  },
+  {
+    "code": "KP",
+    "name": "Corée du Nord",
+    "callingCodes": [
+      "+850"
+    ]
+  },
+  {
+    "code": "KR",
+    "name": "Corée du Sud",
+    "callingCodes": [
+      "+82"
+    ]
+  },
+  {
+    "code": "CR",
+    "name": "Costa Rica",
+    "callingCodes": [
+      "+506"
+    ]
+  },
+  {
+    "code": "HR",
+    "name": "Croatie",
+    "callingCodes": [
+      "+385"
+    ]
+  },
+  {
+    "code": "CU",
+    "name": "Cuba",
+    "callingCodes": [
+      "+53"
+    ]
+  },
+  {
+    "code": "CW",
+    "name": "Curaçao",
+    "callingCodes": [
+      "+599"
+    ]
+  },
+  {
+    "code": "CI",
+    "name": "Côte d’Ivoire",
+    "callingCodes": [
+      "+225"
+    ]
+  },
+  {
+    "code": "DK",
+    "name": "Danemark",
+    "callingCodes": [
+      "+45"
+    ]
+  },
+  {
+    "code": "DJ",
+    "name": "Djibouti",
+    "callingCodes": [
+      "+253"
+    ]
+  },
+  {
+    "code": "DM",
+    "name": "Dominique",
+    "callingCodes": [
+      "+1767"
+    ]
+  },
+  {
+    "code": "ES",
+    "name": "Espagne",
+    "callingCodes": [
+      "+34"
+    ]
+  },
+  {
+    "code": "EE",
+    "name": "Estonie",
+    "callingCodes": [
+      "+372"
+    ]
+  },
+  {
+    "code": "SZ",
+    "name": "Eswatini",
+    "callingCodes": [
+      "+268"
+    ]
+  },
+  {
+    "code": "FJ",
+    "name": "Fidji",
+    "callingCodes": [
+      "+679"
+    ]
+  },
+  {
+    "code": "FI",
+    "name": "Finlande",
+    "callingCodes": [
+      "+358"
+    ]
+  },
+  {
+    "code": "FR",
+    "name": "France",
+    "callingCodes": [
+      "+33"
+    ]
+  },
+  {
+    "code": "GA",
+    "name": "Gabon",
+    "callingCodes": [
+      "+241"
+    ]
+  },
+  {
+    "code": "GM",
+    "name": "Gambie",
+    "callingCodes": [
+      "+220"
+    ]
+  },
+  {
+    "code": "GH",
+    "name": "Ghana",
+    "callingCodes": [
+      "+233"
+    ]
+  },
+  {
+    "code": "GI",
+    "name": "Gibraltar",
+    "callingCodes": [
+      "+350"
+    ]
+  },
+  {
+    "code": "GD",
+    "name": "Grenade",
+    "callingCodes": [
+      "+1473"
+    ]
+  },
+  {
+    "code": "GL",
+    "name": "Groenland",
+    "callingCodes": [
+      "+299"
+    ]
+  },
+  {
+    "code": "GR",
+    "name": "Grèce",
+    "callingCodes": [
+      "+30"
+    ]
+  },
+  {
+    "code": "GP",
+    "name": "Guadeloupe",
+    "callingCodes": [
+      "+590"
+    ]
+  },
+  {
+    "code": "GU",
+    "name": "Guam",
+    "callingCodes": [
+      "+1671"
+    ]
+  },
+  {
+    "code": "GT",
+    "name": "Guatemala",
+    "callingCodes": [
+      "+502"
+    ]
+  },
+  {
+    "code": "GG",
+    "name": "Guernesey",
+    "callingCodes": [
+      "+44"
+    ]
+  },
+  {
+    "code": "GN",
+    "name": "Guinée",
+    "callingCodes": [
+      "+224"
+    ]
+  },
+  {
+    "code": "GQ",
+    "name": "Guinée équatoriale",
+    "callingCodes": [
+      "+240"
+    ]
+  },
+  {
+    "code": "GW",
+    "name": "Guinée-Bissau",
+    "callingCodes": [
+      "+245"
+    ]
+  },
+  {
+    "code": "GY",
+    "name": "Guyana",
+    "callingCodes": [
+      "+592"
+    ]
+  },
+  {
+    "code": "GF",
+    "name": "Guyane française",
+    "callingCodes": [
+      "+594"
+    ]
+  },
+  {
+    "code": "GE",
+    "name": "Géorgie",
+    "callingCodes": [
+      "+995"
+    ]
+  },
+  {
+    "code": "GS",
+    "name": "Géorgie du Sud-et-les Îles Sandwich du Sud",
+    "callingCodes": [
+      "+500"
+    ]
+  },
+  {
+    "code": "HT",
+    "name": "Haïti",
+    "callingCodes": [
+      "+509"
+    ]
+  },
+  {
+    "code": "HN",
+    "name": "Honduras",
+    "callingCodes": [
+      "+504"
+    ]
+  },
+  {
+    "code": "HU",
+    "name": "Hongrie",
+    "callingCodes": [
+      "+36"
+    ]
+  },
+  {
+    "code": "IN",
+    "name": "Inde",
+    "callingCodes": [
+      "+91"
+    ]
+  },
+  {
+    "code": "ID",
+    "name": "Indonésie",
+    "callingCodes": [
+      "+62"
+    ]
+  },
+  {
+    "code": "IQ",
+    "name": "Irak",
+    "callingCodes": [
+      "+964"
+    ]
+  },
+  {
+    "code": "IR",
+    "name": "Iran",
+    "callingCodes": [
+      "+98"
+    ]
+  },
+  {
+    "code": "IE",
+    "name": "Irlande",
+    "callingCodes": [
+      "+353"
+    ]
+  },
+  {
+    "code": "IS",
+    "name": "Islande",
+    "callingCodes": [
+      "+354"
+    ]
+  },
+  {
+    "code": "IL",
+    "name": "Israël",
+    "callingCodes": [
+      "+972"
+    ]
+  },
+  {
+    "code": "IT",
+    "name": "Italie",
+    "callingCodes": [
+      "+39"
+    ]
+  },
+  {
+    "code": "JM",
+    "name": "Jamaïque",
+    "callingCodes": [
+      "+1876"
+    ]
+  },
+  {
+    "code": "JP",
+    "name": "Japon",
+    "callingCodes": [
+      "+81"
+    ]
+  },
+  {
+    "code": "JE",
+    "name": "Jersey",
+    "callingCodes": [
+      "+44"
+    ]
+  },
+  {
+    "code": "JO",
+    "name": "Jordanie",
+    "callingCodes": [
+      "+962"
+    ]
+  },
+  {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "callingCodes": [
+      "+76",
+      "+77"
+    ]
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "callingCodes": [
+      "+254"
+    ]
+  },
+  {
+    "code": "KG",
+    "name": "Kirghizstan",
+    "callingCodes": [
+      "+996"
+    ]
+  },
+  {
+    "code": "KI",
+    "name": "Kiribati",
+    "callingCodes": [
+      "+686"
+    ]
+  },
+  {
+    "code": "KW",
+    "name": "Koweït",
+    "callingCodes": [
+      "+965"
+    ]
+  },
+  {
+    "code": "RE",
+    "name": "La Réunion",
+    "callingCodes": [
+      "+262"
+    ]
+  },
+  {
+    "code": "LA",
+    "name": "Laos",
+    "callingCodes": [
+      "+856"
+    ]
+  },
+  {
+    "code": "LS",
+    "name": "Lesotho",
+    "callingCodes": [
+      "+266"
+    ]
+  },
+  {
+    "code": "LV",
+    "name": "Lettonie",
+    "callingCodes": [
+      "+371"
+    ]
+  },
+  {
+    "code": "LB",
+    "name": "Liban",
+    "callingCodes": [
+      "+961"
+    ]
+  },
+  {
+    "code": "LR",
+    "name": "Liberia",
+    "callingCodes": [
+      "+231"
+    ]
+  },
+  {
+    "code": "LY",
+    "name": "Libye",
+    "callingCodes": [
+      "+218"
+    ]
+  },
+  {
+    "code": "LI",
+    "name": "Liechtenstein",
+    "callingCodes": [
+      "+423"
+    ]
+  },
+  {
+    "code": "LT",
+    "name": "Lituanie",
+    "callingCodes": [
+      "+370"
+    ]
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg",
+    "callingCodes": [
+      "+352"
+    ]
+  },
+  {
+    "code": "MK",
+    "name": "Macédoine du Nord",
+    "callingCodes": [
+      "+389"
+    ]
+  },
+  {
+    "code": "MG",
+    "name": "Madagascar",
+    "callingCodes": [
+      "+261"
+    ]
+  },
+  {
+    "code": "MY",
+    "name": "Malaisie",
+    "callingCodes": [
+      "+60"
+    ]
+  },
+  {
+    "code": "MW",
+    "name": "Malawi",
+    "callingCodes": [
+      "+265"
+    ]
+  },
+  {
+    "code": "MV",
+    "name": "Maldives",
+    "callingCodes": [
+      "+960"
+    ]
+  },
+  {
+    "code": "ML",
+    "name": "Mali",
+    "callingCodes": [
+      "+223"
+    ]
+  },
+  {
+    "code": "MT",
+    "name": "Malte",
+    "callingCodes": [
+      "+356"
+    ]
+  },
+  {
+    "code": "MA",
+    "name": "Maroc",
+    "callingCodes": [
+      "+212"
+    ]
+  },
+  {
+    "code": "MQ",
+    "name": "Martinique",
+    "callingCodes": [
+      "+596"
+    ]
+  },
+  {
+    "code": "MU",
+    "name": "Maurice",
+    "callingCodes": [
+      "+230"
+    ]
+  },
+  {
+    "code": "MR",
+    "name": "Mauritanie",
+    "callingCodes": [
+      "+222"
+    ]
+  },
+  {
+    "code": "YT",
+    "name": "Mayotte",
+    "callingCodes": [
+      "+262"
+    ]
+  },
+  {
+    "code": "MX",
+    "name": "Mexique",
+    "callingCodes": [
+      "+52"
+    ]
+  },
+  {
+    "code": "FM",
+    "name": "Micronésie",
+    "callingCodes": [
+      "+691"
+    ]
+  },
+  {
+    "code": "MD",
+    "name": "Moldavie",
+    "callingCodes": [
+      "+373"
+    ]
+  },
+  {
+    "code": "MC",
+    "name": "Monaco",
+    "callingCodes": [
+      "+377"
+    ]
+  },
+  {
+    "code": "MN",
+    "name": "Mongolie",
+    "callingCodes": [
+      "+976"
+    ]
+  },
+  {
+    "code": "MS",
+    "name": "Montserrat",
+    "callingCodes": [
+      "+1664"
+    ]
+  },
+  {
+    "code": "ME",
+    "name": "Monténégro",
+    "callingCodes": [
+      "+382"
+    ]
+  },
+  {
+    "code": "MZ",
+    "name": "Mozambique",
+    "callingCodes": [
+      "+258"
+    ]
+  },
+  {
+    "code": "MM",
+    "name": "Myanmar (Birmanie)",
+    "callingCodes": [
+      "+95"
+    ]
+  },
+  {
+    "code": "NA",
+    "name": "Namibie",
+    "callingCodes": [
+      "+264"
+    ]
+  },
+  {
+    "code": "NR",
+    "name": "Nauru",
+    "callingCodes": [
+      "+674"
+    ]
+  },
+  {
+    "code": "NI",
+    "name": "Nicaragua",
+    "callingCodes": [
+      "+505"
+    ]
+  },
+  {
+    "code": "NE",
+    "name": "Niger",
+    "callingCodes": [
+      "+227"
+    ]
+  },
+  {
+    "code": "NG",
+    "name": "Nigeria",
+    "callingCodes": [
+      "+234"
+    ]
+  },
+  {
+    "code": "NU",
+    "name": "Niue",
+    "callingCodes": [
+      "+683"
+    ]
+  },
+  {
+    "code": "NO",
+    "name": "Norvège",
+    "callingCodes": [
+      "+47"
+    ]
+  },
+  {
+    "code": "NC",
+    "name": "Nouvelle-Calédonie",
+    "callingCodes": [
+      "+687"
+    ]
+  },
+  {
+    "code": "NZ",
+    "name": "Nouvelle-Zélande",
+    "callingCodes": [
+      "+64"
+    ]
+  },
+  {
+    "code": "NP",
+    "name": "Népal",
+    "callingCodes": [
+      "+977"
+    ]
+  },
+  {
+    "code": "OM",
+    "name": "Oman",
+    "callingCodes": [
+      "+968"
+    ]
+  },
+  {
+    "code": "UG",
+    "name": "Ouganda",
+    "callingCodes": [
+      "+256"
+    ]
+  },
+  {
+    "code": "UZ",
+    "name": "Ouzbékistan",
+    "callingCodes": [
+      "+998"
+    ]
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "callingCodes": [
+      "+92"
+    ]
+  },
+  {
+    "code": "PW",
+    "name": "Palaos",
+    "callingCodes": [
+      "+680"
+    ]
+  },
+  {
+    "code": "PA",
+    "name": "Panama",
+    "callingCodes": [
+      "+507"
+    ]
+  },
+  {
+    "code": "PG",
+    "name": "Papouasie-Nouvelle-Guinée",
+    "callingCodes": [
+      "+675"
+    ]
+  },
+  {
+    "code": "PY",
+    "name": "Paraguay",
+    "callingCodes": [
+      "+595"
+    ]
+  },
+  {
+    "code": "NL",
+    "name": "Pays-Bas",
+    "callingCodes": [
+      "+31"
+    ]
+  },
+  {
+    "code": "BQ",
+    "name": "Pays-Bas caribéens",
+    "callingCodes": [
+      "+599"
+    ]
+  },
+  {
+    "code": "PH",
+    "name": "Philippines",
+    "callingCodes": [
+      "+63"
+    ]
+  },
+  {
+    "code": "PL",
+    "name": "Pologne",
+    "callingCodes": [
+      "+48"
+    ]
+  },
+  {
+    "code": "PF",
+    "name": "Polynésie française",
+    "callingCodes": [
+      "+689"
+    ]
+  },
+  {
+    "code": "PR",
+    "name": "Porto Rico",
+    "callingCodes": [
+      "+1787",
+      "+1939"
+    ]
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "callingCodes": [
+      "+351"
+    ]
+  },
+  {
+    "code": "PE",
+    "name": "Pérou",
+    "callingCodes": [
+      "+51"
+    ]
+  },
+  {
+    "code": "QA",
+    "name": "Qatar",
+    "callingCodes": [
+      "+974"
+    ]
+  },
+  {
+    "code": "HK",
+    "name": "R.A.S. chinoise de Hong Kong",
+    "callingCodes": [
+      "+852"
+    ]
+  },
+  {
+    "code": "MO",
+    "name": "R.A.S. chinoise de Macao",
+    "callingCodes": [
+      "+853"
+    ]
+  },
+  {
+    "code": "RO",
+    "name": "Roumanie",
+    "callingCodes": [
+      "+40"
+    ]
+  },
+  {
+    "code": "GB",
+    "name": "Royaume-Uni",
+    "callingCodes": [
+      "+44"
+    ]
+  },
+  {
+    "code": "RU",
+    "name": "Russie",
+    "callingCodes": [
+      "+7"
+    ]
+  },
+  {
+    "code": "RW",
+    "name": "Rwanda",
+    "callingCodes": [
+      "+250"
+    ]
+  },
+  {
+    "code": "CF",
+    "name": "République centrafricaine",
+    "callingCodes": [
+      "+236"
+    ]
+  },
+  {
+    "code": "DO",
+    "name": "République dominicaine",
+    "callingCodes": [
+      "+1809",
+      "+1829",
+      "+1849"
+    ]
+  },
+  {
+    "code": "EH",
+    "name": "Sahara occidental",
+    "callingCodes": [
+      "+212"
+    ]
+  },
+  {
+    "code": "BL",
+    "name": "Saint-Barthélemy",
+    "callingCodes": [
+      "+590"
+    ]
+  },
+  {
+    "code": "KN",
+    "name": "Saint-Christophe-et-Niévès",
+    "callingCodes": [
+      "+1869"
+    ]
+  },
+  {
+    "code": "SM",
+    "name": "Saint-Marin",
+    "callingCodes": [
+      "+378"
+    ]
+  },
+  {
+    "code": "MF",
+    "name": "Saint-Martin",
+    "callingCodes": [
+      "+590"
+    ]
+  },
+  {
+    "code": "SX",
+    "name": "Saint-Martin (partie néerlandaise)",
+    "callingCodes": [
+      "+1"
+    ]
+  },
+  {
+    "code": "PM",
+    "name": "Saint-Pierre-et-Miquelon",
+    "callingCodes": [
+      "+508"
+    ]
+  },
+  {
+    "code": "VC",
+    "name": "Saint-Vincent-et-les Grenadines",
+    "callingCodes": [
+      "+1784"
+    ]
+  },
+  {
+    "code": "SH",
+    "name": "Sainte-Hélène",
+    "callingCodes": [
+      "+290"
+    ]
+  },
+  {
+    "code": "LC",
+    "name": "Sainte-Lucie",
+    "callingCodes": [
+      "+1758"
+    ]
+  },
+  {
+    "code": "SV",
+    "name": "Salvador",
+    "callingCodes": [
+      "+503"
+    ]
+  },
+  {
+    "code": "WS",
+    "name": "Samoa",
+    "callingCodes": [
+      "+685"
+    ]
+  },
+  {
+    "code": "AS",
+    "name": "Samoa américaines",
+    "callingCodes": [
+      "+1684"
+    ]
+  },
+  {
+    "code": "ST",
+    "name": "Sao Tomé-et-Principe",
+    "callingCodes": [
+      "+239"
+    ]
+  },
+  {
+    "code": "RS",
+    "name": "Serbie",
+    "callingCodes": [
+      "+381"
+    ]
+  },
+  {
+    "code": "SC",
+    "name": "Seychelles",
+    "callingCodes": [
+      "+248"
+    ]
+  },
+  {
+    "code": "SL",
+    "name": "Sierra Leone",
+    "callingCodes": [
+      "+232"
+    ]
+  },
+  {
+    "code": "SG",
+    "name": "Singapour",
+    "callingCodes": [
+      "+65"
+    ]
+  },
+  {
+    "code": "SK",
+    "name": "Slovaquie",
+    "callingCodes": [
+      "+421"
+    ]
+  },
+  {
+    "code": "SI",
+    "name": "Slovénie",
+    "callingCodes": [
+      "+386"
+    ]
+  },
+  {
+    "code": "SO",
+    "name": "Somalie",
+    "callingCodes": [
+      "+252"
+    ]
+  },
+  {
+    "code": "SD",
+    "name": "Soudan",
+    "callingCodes": [
+      "+249"
+    ]
+  },
+  {
+    "code": "SS",
+    "name": "Soudan du Sud",
+    "callingCodes": [
+      "+211"
+    ]
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "callingCodes": [
+      "+94"
+    ]
+  },
+  {
+    "code": "CH",
+    "name": "Suisse",
+    "callingCodes": [
+      "+41"
+    ]
+  },
+  {
+    "code": "SR",
+    "name": "Suriname",
+    "callingCodes": [
+      "+597"
+    ]
+  },
+  {
+    "code": "SE",
+    "name": "Suède",
+    "callingCodes": [
+      "+46"
+    ]
+  },
+  {
+    "code": "SJ",
+    "name": "Svalbard et Jan Mayen",
+    "callingCodes": [
+      "+4779"
+    ]
+  },
+  {
+    "code": "SY",
+    "name": "Syrie",
+    "callingCodes": [
+      "+963"
+    ]
+  },
+  {
+    "code": "SN",
+    "name": "Sénégal",
+    "callingCodes": [
+      "+221"
+    ]
+  },
+  {
+    "code": "TJ",
+    "name": "Tadjikistan",
+    "callingCodes": [
+      "+992"
+    ]
+  },
+  {
+    "code": "TZ",
+    "name": "Tanzanie",
+    "callingCodes": [
+      "+255"
+    ]
+  },
+  {
+    "code": "TW",
+    "name": "Taïwan",
+    "callingCodes": [
+      "+886"
+    ]
+  },
+  {
+    "code": "TD",
+    "name": "Tchad",
+    "callingCodes": [
+      "+235"
+    ]
+  },
+  {
+    "code": "CZ",
+    "name": "Tchéquie",
+    "callingCodes": [
+      "+420"
+    ]
+  },
+  {
+    "code": "TF",
+    "name": "Terres australes françaises",
+    "callingCodes": []
+  },
+  {
+    "code": "IO",
+    "name": "Territoire britannique de l’océan Indien",
+    "callingCodes": [
+      "+246"
+    ]
+  },
+  {
+    "code": "PS",
+    "name": "Territoires palestiniens",
+    "callingCodes": [
+      "+970"
+    ]
+  },
+  {
+    "code": "TH",
+    "name": "Thaïlande",
+    "callingCodes": [
+      "+66"
+    ]
+  },
+  {
+    "code": "TL",
+    "name": "Timor oriental",
+    "callingCodes": [
+      "+670"
+    ]
+  },
+  {
+    "code": "TG",
+    "name": "Togo",
+    "callingCodes": [
+      "+228"
+    ]
+  },
+  {
+    "code": "TK",
+    "name": "Tokelau",
+    "callingCodes": [
+      "+690"
+    ]
+  },
+  {
+    "code": "TO",
+    "name": "Tonga",
+    "callingCodes": [
+      "+676"
+    ]
+  },
+  {
+    "code": "TT",
+    "name": "Trinité-et-Tobago",
+    "callingCodes": [
+      "+1868"
+    ]
+  },
+  {
+    "code": "TN",
+    "name": "Tunisie",
+    "callingCodes": [
+      "+216"
+    ]
+  },
+  {
+    "code": "TM",
+    "name": "Turkménistan",
+    "callingCodes": [
+      "+993"
+    ]
+  },
+  {
+    "code": "TR",
+    "name": "Turquie",
+    "callingCodes": [
+      "+90"
+    ]
+  },
+  {
+    "code": "TV",
+    "name": "Tuvalu",
+    "callingCodes": [
+      "+688"
+    ]
+  },
+  {
+    "code": "UA",
+    "name": "Ukraine",
+    "callingCodes": [
+      "+380"
+    ]
+  },
+  {
+    "code": "UY",
+    "name": "Uruguay",
+    "callingCodes": [
+      "+598"
+    ]
+  },
+  {
+    "code": "VU",
+    "name": "Vanuatu",
+    "callingCodes": [
+      "+678"
+    ]
+  },
+  {
+    "code": "VE",
+    "name": "Venezuela",
+    "callingCodes": [
+      "+58"
+    ]
+  },
+  {
+    "code": "VN",
+    "name": "Viêt Nam",
+    "callingCodes": [
+      "+84"
+    ]
+  },
+  {
+    "code": "WF",
+    "name": "Wallis-et-Futuna",
+    "callingCodes": [
+      "+681"
+    ]
+  },
+  {
+    "code": "YE",
+    "name": "Yémen",
+    "callingCodes": [
+      "+967"
+    ]
+  },
+  {
+    "code": "ZM",
+    "name": "Zambie",
+    "callingCodes": [
+      "+260"
+    ]
+  },
+  {
+    "code": "ZW",
+    "name": "Zimbabwe",
+    "callingCodes": [
+      "+263"
+    ]
+  },
+  {
+    "code": "EG",
+    "name": "Égypte",
+    "callingCodes": [
+      "+20"
+    ]
+  },
+  {
+    "code": "AE",
+    "name": "Émirats arabes unis",
+    "callingCodes": [
+      "+971"
+    ]
+  },
+  {
+    "code": "EC",
+    "name": "Équateur",
+    "callingCodes": [
+      "+593"
+    ]
+  },
+  {
+    "code": "ER",
+    "name": "Érythrée",
+    "callingCodes": [
+      "+291"
+    ]
+  },
+  {
+    "code": "VA",
+    "name": "État de la Cité du Vatican",
+    "callingCodes": [
+      "+39"
+    ]
+  },
+  {
+    "code": "US",
+    "name": "États-Unis",
+    "callingCodes": [
+      "+1"
+    ]
+  },
+  {
+    "code": "ET",
+    "name": "Éthiopie",
+    "callingCodes": [
+      "+251"
+    ]
+  },
+  {
+    "code": "BV",
+    "name": "Île Bouvet",
+    "callingCodes": []
+  },
+  {
+    "code": "CX",
+    "name": "Île Christmas",
+    "callingCodes": [
+      "+61"
+    ]
+  },
+  {
+    "code": "IM",
+    "name": "Île de Man",
+    "callingCodes": [
+      "+44"
+    ]
+  },
+  {
+    "code": "NF",
+    "name": "Île Norfolk",
+    "callingCodes": [
+      "+672"
+    ]
+  },
+  {
+    "code": "KY",
+    "name": "Îles Caïmans",
+    "callingCodes": [
+      "+1345"
+    ]
+  },
+  {
+    "code": "CC",
+    "name": "Îles Cocos",
+    "callingCodes": [
+      "+61"
+    ]
+  },
+  {
+    "code": "CK",
+    "name": "Îles Cook",
+    "callingCodes": [
+      "+682"
+    ]
+  },
+  {
+    "code": "FO",
+    "name": "Îles Féroé",
+    "callingCodes": [
+      "+298"
+    ]
+  },
+  {
+    "code": "HM",
+    "name": "Îles Heard-et-MacDonald",
+    "callingCodes": []
+  },
+  {
+    "code": "FK",
+    "name": "Îles Malouines",
+    "callingCodes": [
+      "+500"
+    ]
+  },
+  {
+    "code": "MP",
+    "name": "Îles Mariannes du Nord",
+    "callingCodes": [
+      "+1670"
+    ]
+  },
+  {
+    "code": "MH",
+    "name": "Îles Marshall",
+    "callingCodes": [
+      "+692"
+    ]
+  },
+  {
+    "code": "UM",
+    "name": "Îles mineures éloignées des États-Unis",
+    "callingCodes": [
+      "+1"
+    ]
+  },
+  {
+    "code": "PN",
+    "name": "Îles Pitcairn",
+    "callingCodes": [
+      "+64"
+    ]
+  },
+  {
+    "code": "SB",
+    "name": "Îles Salomon",
+    "callingCodes": [
+      "+677"
+    ]
+  },
+  {
+    "code": "TC",
+    "name": "Îles Turques-et-Caïques",
+    "callingCodes": [
+      "+1 649"
+    ]
+  },
+  {
+    "code": "VG",
+    "name": "Îles Vierges britanniques",
+    "callingCodes": [
+      "+1 284"
+    ]
+  },
+  {
+    "code": "VI",
+    "name": "Îles Vierges des États-Unis",
+    "callingCodes": [
+      "+1"
+    ]
+  },
+  {
+    "code": "AX",
+    "name": "Îles Åland",
+    "callingCodes": [
+      "+358"
+    ]
+  }
+]

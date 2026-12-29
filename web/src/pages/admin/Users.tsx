@@ -1,0 +1,70 @@
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import { ChevronLeft, ChevronRight, History, KeyRound, LogOut, Pencil, Plus, RefreshCw, Search, ShieldCheck, Trash2, UserCog, UserX, Lock, Unlock, X } from 'lucide-react';
+import { apiFetch } from '../../lib/api';
+import { useMe } from '../../lib/me';
+import { alertDialog, confirmDialog, promptDialog } from '../../lib/dialog';
+import DataActions from '../../components/DataActions';
+import MemberEditor from '../../components/MemberEditor';
+import UserAvatar from '../../components/Avatar';
+import PasswordInput from '../../components/PasswordInput';
+import { Flag } from '../../components/CountrySelect';
+import { Alerts, Empty, Modal, PageHead, fmtDate, useNotice } from '../../components/ui';
+
+type M = { id: number; name: string; email: string; phone: string | null; role: string; role_label: string; status: string; custom_role_id: number | null; created_at: string; last_login_at: string | null; country_code: string | null; is_self: boolean; can_manage: boolean; verification_status: string | null };
+type Detail = M & { sessions_open: number; mfa: boolean; must_change_password: number; can_impersonate: boolean };
+const ST: Record<string, [string, string]> = { active: ['Actif', 'ok'], pending: ['En attente', 'warn'], suspended: ['Suspendu', 'err'], inactive: ['Désactivé', ''], deleted: ['Supprimé', 'err'] };
+const ROLE_FR: Record<string, string> = { super_admin: 'Super-administrateur', admin: 'Administrateur', moderator: 'Modérateur', member: 'Membre' };
+const PER = 12;
+
+/** Gestion des utilisateurs : tableau filtrable, fiche détaillée et actions d'administration (selon la hiérarchie des rôles). */
+export default function Users() {
+  const n = useNotice(); const nav = useNavigate(); const { can } = useMe(); const [rows, setRows] = useState<M[]>([]); const [roles, setRoles] = useState<{ value: string; label: string }[]>([]); const [q, setQ] = useState(''); const [status, setStatus] = useState(''); const [role, setRole] = useState('');
+  const [page, setPage] = useState(1); const [sel, setSel] = useState<number[]>([]); const [detail, setDetail] = useState<Detail | null>(null); const [edit, setEdit] = useState<Partial<M> | null>(null); const [sessions, setSessions] = useState<{ created_at: string; expires_at: string; active: number }[] | null>(null); const [pw, setPw] = useState<Detail | null>(null);
+  const load = useCallback(async () => { try { const d = await apiFetch<{ members: M[]; roles: { value: string; label: string }[] }>('/api/admin/members'); setRows(d.members); setRoles(d.roles); } catch (e) { n.fail(e); } }, []);
+  useEffect(() => { void load(); }, [load]);
+  const list = useMemo(() => rows.filter(r => (!status || r.status === status) && (!role || (r.custom_role_id ? `role:${r.custom_role_id}` : r.role) === role) && `${r.name} ${r.email}`.toLowerCase().includes(q.toLowerCase())), [rows, q, status, role]);
+  const pages = Math.max(1, Math.ceil(list.length / PER)); const shown = list.slice((page - 1) * PER, page * PER); useEffect(() => { setPage(1); }, [q, status, role]);
+  const open = async (m: M) => { try { setDetail((await apiFetch<{ member: Detail }>(`/api/admin/members/${m.id}`)).member); } catch (e) { n.fail(e); } };
+  const act = async (fn: () => Promise<{ message: string }>, keep = false) => { try { const r = await fn(); n.ok(r.message); await load(); if (!keep) setDetail(null); else if (detail) setDetail((await apiFetch<{ member: Detail }>(`/api/admin/members/${detail.id}`)).member); } catch (e) { n.fail(e); } };
+  const call = (id: number, path: string, body?: object) => apiFetch<{ message: string; token?: string; user?: any }>(`/api/admin/members/${id}${path}`, { method: 'POST', body });
+  async function impersonate(m: Detail) {
+    if (!(await confirmDialog(`Prendre le contrôle du compte de ${m.name} ? Vous agirez à sa place pendant 2 heures maximum. Cette action est enregistrée dans le journal d’audit.`, { confirmLabel: 'Prendre le contrôle', danger: false }))) return;
+    try { const r = await call(m.id, '/impersonate'); sessionStorage.setItem('g10_admin_token', localStorage.getItem('g10_token') || ''); sessionStorage.setItem('g10_admin_session', localStorage.getItem('g10_session') || ''); localStorage.setItem('g10_token', r.token!); localStorage.setItem('g10_session', JSON.stringify({ name: r.user.name, role: r.user.admin_space ? 'admin' : 'member' })); window.location.assign(r.user.admin_space ? '/admin' : '/member'); } catch (e) { n.fail(e); }
+  }
+  const cols = [{ label: 'Nom', get: (m: M) => m.name }, { label: 'E-mail', get: (m: M) => m.email }, { label: 'Téléphone', get: (m: M) => m.phone }, { label: 'Rôle', get: (m: M) => m.role_label }, { label: 'Statut', get: (m: M) => ST[m.status]?.[0] }, { label: 'Dernière connexion', get: (m: M) => m.last_login_at }, { label: 'Créé le', get: (m: M) => m.created_at }];
+  const selRows = rows.filter(r => sel.includes(r.id));
+  return <div className="x-page">
+    <PageHead title="Utilisateurs" sub="Créez, modifiez, suspendez ou supprimez des comptes. Vous ne gérez que les comptes de niveau inférieur au vôtre.">{can('members.add') && <button className="x-btn primary" onClick={() => setEdit({})}><Plus size={16} /> Nouveau</button>}</PageHead>
+    <Alerts error={n.error} notice={n.notice} />
+    <div className="us-filters"><div className="x-search grow"><Search size={15} /><input value={q} onChange={e => setQ(e.target.value)} placeholder="Rechercher un nom ou un e-mail…" aria-label="Rechercher" /></div>
+      <select value={status} onChange={e => setStatus(e.target.value)} aria-label="Statut"><option value="">Tous les statuts</option>{Object.entries(ST).map(([k, [l]]) => <option key={k} value={k}>{l}</option>)}</select>
+      <select value={role} onChange={e => setRole(e.target.value)} aria-label="Rôle"><option value="">Tous les rôles</option>{roles.map(r => <option key={r.value} value={r.value}>{r.label}</option>)}</select></div>
+    <div className="x-head-actions" style={{ margin: '12px 0', justifyContent: 'space-between' }}><DataActions title="Utilisateurs" filename="utilisateurs-g10" rows={sel.length ? selRows : list} columns={cols} />{sel.length > 0 && <small>{sel.length} sélectionné(s) <button className="x-btn sm" onClick={() => setSel([])}><X size={12} /></button></small>}</div>
+    {shown.length === 0 ? <div className="x-card"><Empty>Aucun utilisateur.</Empty></div> : <div className="x-card us-card"><div className="x-table-wrap"><table className="x-table us-table"><thead><tr><th style={{ width: 36 }}><input type="checkbox" aria-label="Tout sélectionner" checked={shown.every(r => sel.includes(r.id))} onChange={e => setSel(e.target.checked ? [...new Set([...sel, ...shown.map(r => r.id)])] : sel.filter(x => !shown.some(r => r.id === x)))} /></th><th>Nom</th><th>E-mail</th><th>Rôle</th><th>Pays</th><th>Statut</th><th>Dernière connexion</th></tr></thead>
+      <tbody>{shown.map(m => <tr key={m.id} className="us-row" onClick={() => void open(m)}><td onClick={e => e.stopPropagation()}><input type="checkbox" aria-label={`Sélectionner ${m.name}`} checked={sel.includes(m.id)} onChange={e => setSel(e.target.checked ? [...sel, m.id] : sel.filter(x => x !== m.id))} /></td>
+        <td><span className="us-name"><UserAvatar id={m.id} name={m.name} size={30} /><b data-no-i18n>{m.name}{m.is_self ? ' (vous)' : ''}</b></span></td><td data-no-i18n>{m.email}</td><td>{ROLE_FR[m.role_label] || m.role_label}</td><td>{m.country_code ? <Flag code={m.country_code} size={16} /> : null}</td><td><span className={`x-badge ${ST[m.status]?.[1]}`}>{ST[m.status]?.[0] || m.status}</span></td><td>{m.last_login_at ? fmtDate(m.last_login_at) : ''}</td></tr>)}</tbody></table></div>
+      <div className="us-pager"><span>{list.length} · {page}/{pages}</span><button className="x-btn sm" disabled={page <= 1} onClick={() => setPage(page - 1)} aria-label="Page précédente"><ChevronLeft size={14} /></button><button className="x-btn sm" disabled={page >= pages} onClick={() => setPage(page + 1)} aria-label="Page suivante"><ChevronRight size={14} /></button></div></div>}
+    {detail && <Modal title={detail.name} onClose={() => setDetail(null)} wide><div className="us-detail">
+      {([['E-mail', detail.email], ['Rôle', ROLE_FR[detail.role_label] || detail.role_label], ['Téléphone', detail.phone || '-'], ['Statut', <span className={`x-badge ${ST[detail.status]?.[1]}`}>{ST[detail.status]?.[0]}</span>], ['Double authentification', detail.mfa ? 'Oui' : 'Non'], ['Sessions ouvertes', String(detail.sessions_open)], ['Dernière connexion', detail.last_login_at ? fmtDate(detail.last_login_at) : '-'], ['Créé le', fmtDate(detail.created_at)]] as [string, React.ReactNode][]).map(([k, v]) => <div key={k}><span>{k}</span><b data-no-i18n={k === 'E-mail' ? '' : undefined}>{v}</b></div>)}</div>
+      {detail.is_self ? <p className="sub">Il s’agit de votre compte : gérez-le dans « Mes préférences ».</p> : !detail.can_manage ? <p className="sub">Ce compte est d’un niveau égal ou supérieur au vôtre : vous ne pouvez pas le gérer.</p> : <><h4 className="us-h">Actions</h4><div className="us-actions">
+        {can('members.edit') && <button onClick={() => { setEdit(detail); setDetail(null); }}><Pencil size={14} /> Modifier</button>}
+        {can('members.suspend') && (detail.status === 'active' ? <button onClick={async () => { if (await confirmDialog(`Suspendre le compte de ${detail.name} ? Il sera déconnecté.`, { confirmLabel: 'Suspendre' })) void act(() => apiFetch(`/api/admin/members/${detail.id}`, { method: 'PATCH', body: { status: 'suspended' } })); }}><Lock size={14} /> Suspendre…</button> : <button onClick={() => void act(() => apiFetch(`/api/admin/members/${detail.id}`, { method: 'PATCH', body: { status: 'active' } }))}><Unlock size={14} /> Activer</button>)}
+        {can('members.suspend') && detail.status !== 'inactive' && <button onClick={async () => { if (await confirmDialog(`Désactiver le compte de ${detail.name} ?`, { confirmLabel: 'Désactiver' })) void act(() => apiFetch(`/api/admin/members/${detail.id}`, { method: 'PATCH', body: { status: 'inactive' } })); }}><UserX size={14} /> Désactiver…</button>}
+        {can('members.edit') && <><button onClick={async () => { if (!(await confirmDialog(`Générer un mot de passe temporaire pour ${detail.name} ?`, { confirmLabel: 'Générer', danger: false }))) return; try { const r: any = await call(detail.id, '/reset-password'); if (r.generated_password) await alertDialog(`Mot de passe temporaire (à transmettre au membre) :\n\n${r.generated_password}`, { title: 'Mot de passe temporaire', tone: 'success' }); n.ok(r.message); } catch (e) { n.fail(e); } }}><RefreshCw size={14} /> Mot de passe temporaire</button><button onClick={() => setPw(detail)}><KeyRound size={14} /> Définir un mot de passe…</button>
+          <button onClick={() => void act(() => call(detail.id, '/force-change'), true)}><ShieldCheck size={14} /> Forcer le changement</button><button onClick={() => void act(() => call(detail.id, '/close-sessions'), true)}><LogOut size={14} /> Fermer les sessions</button></>}
+        <button onClick={async () => { try { setSessions((await apiFetch<{ sessions: any[] }>(`/api/admin/members/${detail.id}/sessions`)).sessions); } catch (e) { n.fail(e); } }}><History size={14} /> Connexions</button>
+        {can('roles.manage') || detail.can_impersonate ? <button onClick={() => nav(`/admin/roles?user=${detail.id}`)}><ShieldCheck size={14} /> Permissions individuelles…</button> : null}
+        {detail.can_impersonate && <button onClick={() => void impersonate(detail)}><UserCog size={14} /> Prendre le contrôle</button>}
+        {can('members.delete') && <button className="danger" onClick={async () => { if (await confirmDialog(`Mettre ${detail.name} à la corbeille ? Le super-administrateur pourra le restaurer pendant 90 jours.`, { confirmLabel: 'Mettre à la corbeille' })) void act(() => apiFetch(`/api/admin/members/${detail.id}`, { method: 'DELETE' })); }}><Trash2 size={14} /> Mettre à la corbeille…</button>}</div></>}</Modal>}
+    {sessions && <Modal title="Connexions récentes" onClose={() => setSessions(null)}>{sessions.length === 0 ? <Empty>Aucune session enregistrée.</Empty> : <div className="x-list">{sessions.map((s, i) => <div className="x-row" key={i}><div className="grow"><b>{fmtDate(s.created_at)}</b><small>expire le {fmtDate(s.expires_at)}</small></div><span className={`x-badge ${s.active ? 'ok' : ''}`}>{s.active ? 'Active' : 'Terminée'}</span></div>)}</div>}</Modal>}
+    {pw && <SetPassword m={pw} onClose={() => setPw(null)} onDone={msg => { setPw(null); n.ok(msg); void load(); }} />}
+    {edit && <MemberEditor initial={edit as any} roles={roles} onClose={() => setEdit(null)} onSaved={msg => { setEdit(null); n.ok(msg); void load(); }} />}
+  </div>;
+}
+function SetPassword({ m, onClose, onDone }: { m: Detail; onClose: () => void; onDone: (msg: string) => void }) {
+  const n = useNotice(); const [p, setP] = useState(''); const [force, setForce] = useState(true);
+  async function go(e: React.FormEvent) { e.preventDefault(); try { const r = await apiFetch<{ message: string }>(`/api/admin/members/${m.id}/set-password`, { method: 'POST', body: { password: p, force_change: force } }); onDone(r.message); } catch (err) { n.fail(err); } }
+  return <Modal title={`Définir un mot de passe - ${m.name}`} onClose={onClose}><form className="x-form" onSubmit={go}><Alerts error={n.error} /><label className="x-field">Nouveau mot de passe<PasswordInput required minLength={12} value={p} onChange={e => setP(e.target.value)} autoComplete="new-password" /><small>12 caractères minimum, avec au moins une lettre et un chiffre.</small></label>
+    <label className="x-field row"><span>Exiger un nouveau changement à la prochaine connexion</span><input type="checkbox" checked={force} onChange={e => setForce(e.target.checked)} style={{ width: 20, height: 20 }} /></label><button className="x-btn primary">Enregistrer</button></form></Modal>;
+}
